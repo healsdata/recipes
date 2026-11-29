@@ -39,7 +39,6 @@
 
 ### Other
 
-* [Gyro II's White Sauce](other/white-sauce.md)
 * [Peanut Caramel Overnight Oats](other/peanut-caramel-overnight-oats.md)
 * [Speculoos Spice Blend](other/speculoos-spice-blend.md)
 

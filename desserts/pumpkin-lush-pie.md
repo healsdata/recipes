@@ -4,7 +4,7 @@ yields: [10 servings]
 prep: [25 mins]
 cook: [0 mins]
 chill: [240 mins]
-made: [n/a]
+made: [2026-11-29]
 ---
 
 # Pumpkin Lush Pie

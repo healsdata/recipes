@@ -3,7 +3,7 @@ categories: [dessert]
 yields: [10 slices]
 prep: [15 mins]
 cook: [45 mins]
-made: [n/a]
+made: [2026-09-26]
 ---
 
 # Espresso Banana Bread
