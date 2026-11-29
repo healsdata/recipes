@@ -18,6 +18,7 @@
 * [Buffalo White Bean Dip](sides/buffalo-white-bean-dip.md)
 * [Matt's Favorite Coleslaw](sides/coleslaw.md)
 * [Nebraskan Secret Cornbread](sides/secret-cornbread.md)
+* [Orzo Rice Pilaf](sides/orzo-rice-pilaf.md)
 
 ### Desserts
 
