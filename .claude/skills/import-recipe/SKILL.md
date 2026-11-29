@@ -15,7 +15,7 @@ formatting if anything below is ambiguous.
 
 2. **Fetch the page** with WebFetch. Ask it to extract: recipe title, author
    or site byline, full ingredient list with quantities, full instructions,
-   and any stated yield/prep time/cook time.
+   and any stated yield/prep time/cook time/chill time.
 
 3. **Pick the folder and category.** Match existing conventions — don't
    invent new top-level folders without asking:
@@ -26,6 +26,7 @@ formatting if anything below is ambiguous.
    | `desserts/` | `[dessert]` (add tags, e.g. `[dessert,thanksgiving]`) |
    | `sides/`    | `[side]`                                           |
    | `drinks/`   | `[drinks]`                                         |
+   | `other/`    | `[other]` (add tags, e.g. `[other,breakfast]`)     |
 
    If the recipe doesn't clearly fit one of these, ask the user rather than
    guessing.
@@ -43,6 +44,8 @@ formatting if anything below is ambiguous.
    - `categories:` from step 3
    - `yields:`, `prep:`, `cook:` as single-item bracketed arrays, e.g.
      `[4 servings]`, `[10 mins]`; use `[n/a]` if the source doesn't say
+   - `chill:` — only when the recipe has a chill/set/rest time, in the same
+     format (e.g. `[240 mins]`); omit the field otherwise
    - `made:` — this repo records the date the dish was actually cooked.
      Default to "[n/a]", but tell the user to update it once they've
      actually made it.
@@ -55,7 +58,16 @@ formatting if anything below is ambiguous.
    folder from step 3 (e.g. `sides/garlic-mashed-potatoes.md`). If a file
    already exists at that path, confirm with the user before overwriting.
 
-9. **Write the file**, then show the user the final result.
+9. **Write the file.**
+
+10. **Add it to the README table of contents.** In `README.md`, add
+    `* [Recipe Title](folder/slug.md)` under the `###` heading matching the
+    folder (`entree/` → Entrees, `sides/` → Sides, `desserts/` → Desserts,
+    `drinks/` → Drinks, `other/` → Other). Keep each section sorted
+    alphabetically by title, and use the title exactly as it appears in the
+    recipe's `#` heading.
+
+11. **Show the user** the final recipe file and the README line you added.
 
 ## Template
 
@@ -65,6 +77,7 @@ categories: [category]
 yields: [amount]
 prep: [time]
 cook: [time]
+chill: [time]  # optional
 made: [YYYY-MM-DD]
 ---
 
