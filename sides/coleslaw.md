@@ -1,8 +1,9 @@
 ---
 categories: [side]
 yields: [10 servings]
-prep: [10 mins, chill overnight]
+prep: [10 mins]
 cook: [n/a]
+chill: [overnight]
 made: [2011-06-05]
 ---
 

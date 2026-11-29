@@ -1,8 +1,9 @@
 ---
 categories: [dessert]
 yields: [8 servings]
-prep: [5 mins, chill 1 hour]
+prep: [5 mins]
 cook: [n/a]
+chill: [60 mins]
 made: [2017-11-11]
 ---
 
