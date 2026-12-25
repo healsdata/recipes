@@ -9,6 +9,7 @@
 * [Chipotle Cottage Cheese Egg Salad](entree/chipotle-cottage-cheese-egg-salad.md)
 * [Creamy High-Fibre Mushroom Barley](entree/creamy-high-fibre-mushroom-barley.md)
 * [Gluten-Free Shepherd's Pie](entree/shepherds-pie.md)
+* [Homemade Hot Pockets](entree/homemade-hot-pockets.md)
 * [Miso Butter Bean Udon](entree/miso-butter-bean-udon.md)
 * [Peanut Sauce Butter Beans](entree/peanut-sauce-butter-beans.md)
 * [Roasted Red Pepper and Bean Pasta](entree/roasted-red-pepper-bean-pasta.md)
@@ -26,9 +27,12 @@
 * [Carrot Cake Cobbler with Caramel Pecan Filling](desserts/carrot-cake-cobbler-with-caramel-pecan-filling.md)
 * [Classic Chocolate Pudding Pie](desserts/chocolate-pudding-pie.md)
 * [Espresso Banana Bread](desserts/espresso-banana-bread.md)
+* [Funfetti Puppy Chow](desserts/funfetti-puppy-chow.md)
 * [Gingerbread Sweet Potato Donuts](desserts/gingerbread-sweet-potato-donuts.md)
 * [Low Cal Carrot Cake](desserts/low-cal-carrot-cake.md)
+* [One-Dish Chocolate Cake](desserts/one-dish-chocolate-cake.md)
 * [Pumpkin Lush Pie](desserts/pumpkin-lush-pie.md)
+* [Strawberry Ice Cream Cake](desserts/strawberry-ice-cream-cake.md)
 * [Sweet Potato Pie](desserts/sweet-potato-pie.md)
 
 ### Drinks
