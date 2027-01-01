@@ -12,6 +12,7 @@
 * [Homemade Hot Pockets](entree/homemade-hot-pockets.md)
 * [Miso Butter Bean Udon](entree/miso-butter-bean-udon.md)
 * [Peanut Sauce Butter Beans](entree/peanut-sauce-butter-beans.md)
+* [Pozole Rojo](entree/pozole-rojo.md)
 * [Roasted Red Pepper and Bean Pasta](entree/roasted-red-pepper-bean-pasta.md)
 
 ### Sides
