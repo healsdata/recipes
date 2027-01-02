@@ -25,6 +25,7 @@
 ### Desserts
 
 * [Apple Cider Donut Rice Krispies](desserts/apple-cider-donut-rice-krispies.md)
+* [Arroz con Dulce](desserts/arroz-con-dulce.md)
 * [Carrot Cake Cobbler with Caramel Pecan Filling](desserts/carrot-cake-cobbler-with-caramel-pecan-filling.md)
 * [Classic Chocolate Pudding Pie](desserts/chocolate-pudding-pie.md)
 * [Espresso Banana Bread](desserts/espresso-banana-bread.md)
